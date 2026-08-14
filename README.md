@@ -12,7 +12,7 @@
 - 📊 Experience building ETL pipelines, distributed data processing systems, and ML models with Python, SQL, PySpark, and AWS
 - ☁️ AWS Certified Data Engineer – Associate | AWS Machine Learning Foundations | Azure Data Scientist Associate (DP-100)
 - 🌐 Portfolio: **www.saadbebal.com**
-- 📫 Reach me at: **sbebal@depaul.edu**
+- 📫 Reach me at: **saadbebal.work@gmail.com**
 
 ---
 
